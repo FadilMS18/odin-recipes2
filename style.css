@@ -9,10 +9,8 @@
 }
 
 a{
+    color: black;
     text-decoration: none;
-    color: lightblue;
-    cursor: pointer;
-    transition: .2s;
 }
 
 body{
@@ -25,9 +23,7 @@ body{
     height: 100vh;
     display: flex;
     position: relative;
-
     align-items: center;
-    
 }
 
 .overlay{
@@ -52,19 +48,21 @@ body{
 }
 
 #header{
-    font-size: 1.3rem;
-    cursor: pointer;
-    transition: .2s;
-    text-shadow: 0px 8px 24px rgba(0, 0, 0, .5) ;
-}
-
-
-#right-nav-container{
-    list-style-type: none;
     display: flex;
 }
 
-#right-nav-container > li {
+#header > a{
+    font-size: 1.3rem;
+    text-shadow: 0px 8px 24px rgba(0, 0, 0, .5) ;
+    cursor: pointer;
+    transition: .2s;
+}
+
+#right-nav-container{
+    display: flex;
+}
+
+#right-nav-container > a {
     padding:10px 20px;
     cursor: pointer;
     transition: .2s;
@@ -73,17 +71,16 @@ body{
     text-shadow: 0px 8px 24px rgba(0, 0, 0, .5) ;
 }
 
-#right-nav-container >li:hover, #header:hover, a:hover{
+#right-nav-container >a:hover, #header > a:hover, #github-link:hover{
     transform: translateY(-2px);
     color: rgb(0, 115, 182);
 }
 
-#right-nav-container > li > span{
+#right-nav-container > a > span{
     margin-left: 10px;
     font-size: 2rem;
     height: 20px;
 }
-
 
 #home-heading{
     display: flex;
@@ -106,3 +103,9 @@ body{
     text-shadow: 0px 8px 24px rgba(0, 0, 0, .4) ;
 }
 
+#github-link{
+    text-decoration: none;
+    color: lightblue;
+    cursor: pointer;
+    transition: .2s;
+}
