@@ -8,29 +8,101 @@
     src: url(./font/super_vcr_mono/SUPER-VCR_MONO.ttf);
 }
 
+a{
+    text-decoration: none;
+    color: lightblue;
+    cursor: pointer;
+    transition: .2s;
+}
+
 body{
     font-family:super-vcr;
 }
 
 #background{
-    background-color: rgba(255, 187, 103, 0.416);
-    height: 1000px;
+    background:url(./assets/gif/pixel\ art\ GIF.gif) center;
+    background-size:cover ;
+    height: 100vh;
     display: flex;
+    position: relative;
+
+    align-items: center;
+    
+}
+
+.overlay{
+    border-image-source: linear-gradient(to right, rgba(0, 0, 0 , .6), rgba(0, 0, 0, .8));
+    border-image-slice: fill 1;
 }
 
 /* NavBar css */
 #nav{
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    left:25px ;
     background-color:white;
     height:70px;
-    width: 100%;
-    margin: 15px 25px;
-    padding: 0 25px;
+    padding: 0 25px 0 35px;
     border-radius: 15px;
     box-shadow: 0px 0px 10px  rgba(0, 0, 0, .2);
     display: flex;
     align-items: center;
+    justify-content: space-between;
 }
 
 #header{
-    font-size: 1.5rem;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: .2s;
+    text-shadow: 0px 8px 24px rgba(0, 0, 0, .5) ;
 }
+
+
+#right-nav-container{
+    list-style-type: none;
+    display: flex;
+}
+
+#right-nav-container > li {
+    padding:10px 20px;
+    cursor: pointer;
+    transition: .2s;
+    display: flex;
+    align-items: center;
+    text-shadow: 0px 8px 24px rgba(0, 0, 0, .5) ;
+}
+
+#right-nav-container >li:hover, #header:hover, a:hover{
+    transform: translateY(-2px);
+    color: rgb(0, 115, 182);
+}
+
+#right-nav-container > li > span{
+    margin-left: 10px;
+    font-size: 2rem;
+    height: 20px;
+}
+
+
+#home-heading{
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    padding-bottom: 150px;
+    gap:20px;
+    padding-left: 50px;
+    color: white;
+}
+
+#home-heading > h2{
+    font-size: 5rem;
+    text-shadow: 0px 8px 24px rgba(149, 157, 165, .2) ;
+}
+
+#home-heading > p{
+    font-size: 1.1rem;
+    line-height: 2rem;
+    text-shadow: 0px 8px 24px rgba(0, 0, 0, .4) ;
+}
+
