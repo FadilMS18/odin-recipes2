@@ -51,7 +51,7 @@ body{
     display: flex;
 }
 
-#header > a{
+#header > p{
     font-size: 1.3rem;
     text-shadow: 0px 8px 24px rgba(0, 0, 0, .5) ;
     cursor: pointer;
@@ -62,8 +62,12 @@ body{
     display: flex;
 }
 
-#right-nav-container > a {
+#right-nav-container > button, #right-nav-container > a{
+    border: none;
+    background-color: white;
+    font-size: .9rem;
     padding:10px 20px;
+    font-family: super-vcr;
     cursor: pointer;
     transition: .2s;
     display: flex;
@@ -71,12 +75,12 @@ body{
     text-shadow: 0px 8px 24px rgba(0, 0, 0, .5) ;
 }
 
-#right-nav-container >a:hover, #header > a:hover, #github-link:hover{
+#right-nav-container >button:hover, #right-nav-container > a:hover ,#header > p:hover, #github-link:hover{
     transform: translateY(-2px);
     color: rgb(0, 115, 182);
 }
 
-#right-nav-container > a > span{
+#right-nav-container > button > span{
     margin-left: 10px;
     font-size: 2rem;
     height: 20px;
